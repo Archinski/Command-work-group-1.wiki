@@ -2,12 +2,12 @@
 
 **Стек технологий:**
 
-* * * Java
-* * * Spring Boot
-* * * H2 Database
-* * * REST API
-* * * Maven/Gradle
-* * * Telegram Bot API
+* Java
+*  Spring Boot
+*  H2 Database
+*  REST API
+*  Maven/Gradle
+*  Telegram Bot API
 
 **Краткое описание:**
 
