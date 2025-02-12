@@ -17,9 +17,8 @@
 **Ссылки на документацию:**
 
 *    **Требования к системе:** [[Требования](https://github.com/Archinski/Command-work-group-1/wiki/Requirements)]
-*    **Архитектура приложения:** []
-*    **Документация REST API (Swagger/OpenAPI):** []
-*    **Требования для развертывания:** []
+*    **Архитектура приложения:** [[Архитектура](https://github.com/Archinski/Command-work-group-1/wiki/Architecture)]
+*    **Требования для развертывания:** [[Требования к развертыванию](https://github.com/Archinski/Command-work-group-1/wiki/Deployment-Requirements)]
 
 ***
 
