@@ -1,6 +1,6 @@
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&pause=500&color=F70C05&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Добро+пожаловать+❤️" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&pause=500&color=F70C05&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Добро+пожаловать;В+наш+проект+❤️" alt="Typing SVG" />
 
-# Система рекомендаций кредитных продуктов для Стар Банка 
+# Система рекомендаций кредитных продуктов для Стар Банка 📌
 
 **Технический стек:** 
 * Java 
