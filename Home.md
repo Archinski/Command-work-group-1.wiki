@@ -1,1 +1,29 @@
-Welcome to the Command-work-group-1 wiki!
+<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&pause=500&color=F70C05&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Добро+пожаловать+❤️" alt="Typing SVG" />
+
+# Система рекомендаций кредитных продуктов для Стар Банка 
+
+**Технический стек:** 
+* Java 
+* Spring Boot 
+* H2 Database 
+* REST API 
+* Maven/Gradle 
+* Telegram Bot API 
+
+**Краткое описание:** 
+
+Микросервис, предоставляющий персонализированные рекомендации кредитных продуктов клиентам банка через мобильное приложение, личный кабинет и Telegram-бот. 
+
+***
+
+**Ссылки на документацию:**
+
+*    **Требования к системе:** [[Требования](https://github.com/Archinski/Command-work-group-1/wiki/Requirements)]
+*    **Архитектура приложения:** [[Архитектура](https://github.com/Archinski/Command-work-group-1/wiki/Architecture)]
+*    **Требования для развертывания:** [[Требования к развертыванию](https://github.com/Archinski/Command-work-group-1/wiki/Deployment-Requirements)]
+
+***
+
+**Краткое содержание:**
+
+Этот проект разработан для создания интеллектуальной системы рекомендаций кредитных продуктов, которая поможет банку "Стар" улучшить свои маркетинговые стратегии и повысить уровень удовлетворенности клиентов за счет предоставления им персонализированных и релевантных предложений. Система состоит из REST API, взаимодействующего с базой данных и логикой рекомендаций, а также интегрирована с Telegram-ботом для удобства пользователей.
